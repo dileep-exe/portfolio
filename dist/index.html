@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dileep Kumar • Skybound Portfolio</title>
+<meta name="description" content="Explore Dileep Kumar's machine learning projects, campus work at MRCE and writings in a 3D flight over the islands.">
+<meta name="theme-color" content="#0a59a7">
+<link rel="preload" as="image" href="assets/sky.png">
+<link rel="preload" as="font" href="assets/title.woff2" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="plane" viewBox="0 0 32 32"><path fill="currentColor" d="M13.8 6c0-1.7 1-5 2.2-5s2.2 3.3 2.2 5v6l11.6 7v3.2l-11.6-4.7v8l4.4 3.2v2L16 29l-6.6 1.7v-2l4.4-3.2v-8L2.2 22.2V19l11.6-7Z"/></symbol>
+<symbol id="wave" viewBox="0 0 24 24"><path d="M3 10v4M7.5 6v12M12 3v18M16.5 7v10M21 10v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+<main id="world" data-stop="0">
+<div id="sky"><div id="nightSky"></div></div><div class="veil"></div>
+<div id="scene" aria-hidden="true"></div>
+<div class="shade"></div>
+<header>
+<a href="#home" aria-label="Dileep Kumar, home" class="brand" data-go="0"><img alt="" src="assets/mark.svg"></a>
+<nav aria-label="Portfolio sections" id="navigation"><a href="#home" data-go="0" aria-current="page">Home</a><a href="#about" data-go="1">About</a><a href="#projects" data-go="2">Projects</a><a href="#writings" data-go="3">Writings</a><a href="#connect" data-go="4">Connect</a></nav>
+<div class="tools">
+<button id="theme" class="circle" title="Switch to dark mode" aria-label="Switch to dark mode"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M20.8 14A9.15 9.15 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.5v2.2m0 16.6v2.2M1.5 12h2.2m16.6 0h2.2M4.6 4.6l1.6 1.6m11.6 11.6 1.6 1.6m0-14.8-1.6 1.6M6.2 17.8l-1.6 1.6"/></svg></button>
+<button id="audio" aria-pressed="true" title="Turn sound off" aria-label="Turn sound off"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#wave"/><path class="muted" d="M2 2L22 22" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg><span>Sound on</span></button>
+<button id="menu" aria-label="Menu" class="circle" aria-controls="navigation" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+</header>
+<section id="intro" aria-live="polite" aria-atomic="true">
+<div id="copy">
+<div class="kicker">Hello, I'm</div>
+<h1>Dileep<br>Kumar<span>.</span></h1>
+<p class="role">AI ML Engineer <i></i> Writer</p>
+<button class="cta" id="action"><svg><use href="#plane"/></svg>Start flight</button>
+</div>
+</section>
+<footer>
+<button id="advance"><svg viewBox="0 0 24 32" class="mouse"><rect x="3" y="1.5" width="18" height="28.5" rx="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><svg class="touch" viewBox="0 0 24 24"><path d="M4 16l8-8 8 8" stroke="currentColor" stroke-width="2" fill="none"/></svg><span id="hint">Scroll to fly</span></button>
+<div class="route" role="group" aria-label="Flight destinations"><div class="track"></div>
+<button aria-label="Home" title="Home" data-go="0" aria-current="page"></button><button aria-label="About" title="About" data-go="1"></button><button aria-label="Projects" title="Projects" data-go="2"></button><button aria-label="Writings" title="Writings" data-go="3"></button>
+<button aria-label="Connect" title="Connect" data-go="4"></button>
+<div class="pin"><svg><use href="#plane"/></svg></div></div>
+<div class="place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><path d="M12 22S4.5 14 4.5 9a7.5 7.5 0 1 1 15 0C19.5 14 12 22 12 22Z"/><circle cx="12" cy="9" r="2.5"/></svg>Hyderabad, India</div>
+</footer>
+</main>
+<dialog id="details" aria-labelledby="panelTitle"><div class="panelHead"><div class="mini" id="panelTitle"></div><button class="circle" id="close" aria-label="Close"><svg><use href="#cross"/></svg></button></div><div id="panel"></div></dialog>
+<script type="module" src="main.js?v=20261220-3"></script>
+</body>
+</html>

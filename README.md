@@ -1,4 +1,4 @@
-# Dileep Kumar · Skybound
+# Dileep Kumar · Portfolio
 
 This is the editable portfolio from 20 December 2026, including the new close-up of **Oh my Cinderella!**. The files in `dist/` are both the source you edit and the site you publish. There is no build step, account sign-in, package installation or CDN dependency for the site itself.
 

@@ -1,0 +1,21 @@
+﻿DILEEP KUMAR / SKYBOUND PORTFOLIO
+20 December 2026
+
+Viewing on Mobile
+
+Open the site link on your phone and use it in portrait mode. Swipe up or left on the sky to see the next section. Swipe down or right to go back. You can also jump to any section using the top menu or the dots at the bottom. Scroll inside a panel to read more. Clicking "Resume" in the About section will directly download the PDF. Clicking the "Writings" island or "My work" will open the writings panel.
+Opening on Another Laptop
+
+1. Right-click the ZIP file and select "Extract All". Open the Dileep-Portfolio folder.
+2. If you have Python 3.8 or a newer version on Windows, double-click Start-Windows.cmd. The site will open in your browser. Keep that terminal window open, and press Ctrl+C to stop it. On Mac or Linux, run python3 preview.py from this folder.
+3. If you don't have Python, open the dist folder in VS Code and run index.html using Live Server. Double-clicking index.html directly might prevent the browser from loading the 3D modules.
+Making Changes
+
+Open the Dileep-Portfolio folder in VS Code. Edit the files inside the dist folder, save them, and refresh your browser. Check README.md to see which section is located in which file.
+Deploying
+
+In your static hosting settings, select dist as the publish folder and leave the build command blank. If you are uploading files directly, upload all the files and subfolders inside dist together. Ensure index.html is placed in the main (root) folder of the site. GitHub is not required.
+
+
+Note: This contains your photo, resume, and contact details. Please review those details before making the site public. Changes made on your laptop will not automatically update on the live site.
+For instructions in English and a guide to the code, open README.md.
